@@ -1,0 +1,53 @@
+.vscode/
+*/.vscode/
+*/*/.vscode/
+
+# Build artifacts
+Binaries/
+Build/
+*/Binaries
+*/Build/
+*/*/Binaries
+*/*/Build/
+
+# Intermediate files
+Intermediate/
+*/Intermediate/
+*/*/Intermediate/
+
+# Saved data
+Saved/
+DerivedDataCache/
+*/Saved/
+*/DerivedDataCache/
+*/*/Saved/
+*/*/DerivedDataCache/
+
+# Generated project files (Visual Studio, XCode, etc.)
+*.sln
+*.suo
+*.user
+*.vcxproj
+*.xcworkspace
+*.xcodeproj
+*/*.sln
+*/*.suo
+*/*.user
+*/*.vcxproj
+*/*.xcworkspace
+*/*.xcodeproj
+
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*/*.tmp
+*/*.log
+*/*.bak
+
+# Platform-specific files
+.DS_Store
+Thumbs.db
+*/.DS_Store
+*/Thumbs.db
