@@ -6,6 +6,7 @@
 
 UBatteryIndicatorComponent::UBatteryIndicatorComponent()
 {
+	bCanEverAffectNavigation = false;
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> StaticMeshAsset(TEXT("/Game/_GENERATED/MarcoSecchi/SM_HeadLight.SM_HeadLight"));
 	
 	if (StaticMeshAsset.Succeeded())

@@ -21,4 +21,7 @@ protected:
 	TObjectPtr<UBehaviorTree> BehaviorTree;
 	
 	virtual void OnPossess(APawn* InPawn) override;
+	
+private:
+	void LogFromMethod(FString message);
 };

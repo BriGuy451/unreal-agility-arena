@@ -13,6 +13,7 @@ ABaseDummyCharacterFixed::ABaseDummyCharacterFixed()
 	PrimaryActorTick.bCanEverTick = true;
 	PrimaryActorTick.TickInterval = .25f;
 
+	bCanAffectNavigationGeneration = false;
 	bUseControllerRotationPitch = false;
 	bUseControllerRotationYaw = false;
 	bUseControllerRotationRoll = false;
@@ -71,6 +72,11 @@ void ABaseDummyCharacterFixed::Tick(float DeltaTime)
 	}
 
 	BatteryLevel = FMath::Clamp<float>(BatteryLevel, 0.f, MaxBatteryLevel);
+	
+	const auto BatteryPercentage = BatteryLevel / MaxBatteryLevel;
+	FString DebugMsg = TEXT("Battery Percentage:") + FString::SanitizeFloat(BatteryPercentage);
+	LogFromMethod(DebugMsg);
+	
 	const auto NewStatus = GetBatteryStatus();
 	if (CurrentStatus != NewStatus)
 	{
@@ -93,6 +99,7 @@ void ABaseDummyCharacterFixed::SetRunSpeed()
 EBatteryStatusFixed ABaseDummyCharacterFixed::GetBatteryStatus() const 
 {
 	const auto Value = BatteryLevel / MaxBatteryLevel;
+		
 	if (Value < .05f)
 		return EBatteryStatusFixed::EBS_Empty;
 	if (Value < .35f)
@@ -101,4 +108,9 @@ EBatteryStatusFixed ABaseDummyCharacterFixed::GetBatteryStatus() const
 		return EBatteryStatusFixed::EBS_Medium;
 	
 	return EBatteryStatusFixed::EBS_Full;
+}
+
+void ABaseDummyCharacterFixed::LogFromMethod(FString message)
+{
+	UE_LOG(LogTemp, Display, TEXT("ABaseDummyCharacterFixed: %s"), *message);
 }

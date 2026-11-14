@@ -57,4 +57,7 @@ public:
 	
 	UFUNCTION(BlueprintCallable, BlueprintGetter, Category = "Dummy Character")
 	EBatteryStatusFixed GetBatteryStatus() const;
+	
+private:
+	void LogFromMethod(FString message);
 };
