@@ -2,6 +2,7 @@
 
 
 #include "BaseDummyAIController.h"
+#include "BehaviorTree/BlackboardComponent.h"
 
 void ABaseDummyAIController::OnPossess(APawn* InPawn)
 {
@@ -13,6 +14,17 @@ void ABaseDummyAIController::OnPossess(APawn* InPawn)
 		LogFromMethod(FString("RunBehaviorTree"));
 		RunBehaviorTree(BehaviorTree);
 	}
+	
+	GetPawn()->OnTakeAnyDamage.AddDynamic(this, &ABaseDummyAIController::OnPawnDamaged);
+}
+
+void ABaseDummyAIController::OnPawnDamaged(AActor* DamagedActor, float Damage, const UDamageType* DamageType, AController* InstigatedBy, AActor* DamageCauser)
+{
+	const auto BlackboardComp = GetBlackboardComponent();
+	BlackboardComp->SetValueAsBool("IsHit", true);
+	
+	if (DamagedActor->Tags.Num() > 0)
+		DamagedActor->Tags[0] = "Untagged";
 }
 
 void ABaseDummyAIController::LogFromMethod(FString message)

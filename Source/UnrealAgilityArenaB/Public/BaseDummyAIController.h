@@ -22,6 +22,9 @@ protected:
 	
 	virtual void OnPossess(APawn* InPawn) override;
 	
+	UFUNCTION()
+	void OnPawnDamaged(AActor* DamagedActor, float Damage, const UDamageType* DamageType, AController* InstigatedBy, AActor* DamageCauser);
+	
 private:
 	void LogFromMethod(FString message);
 };
