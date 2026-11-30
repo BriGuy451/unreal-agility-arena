@@ -6,17 +6,26 @@ This collection of individual projects from the book `AI in Unreal Engine 5` was
 - C++ project and not a blueprint project. 
 - Tracks progression of each chapters starting from Ch. 8 to Ch. 14 (this is where the book focuses on C++, requiring C++ only project)
 - Branches for chapters are labeled `chapter<#>-start` and `chapter<#>-end`, where the hashtag correlates to the chapter number.
-- C++ development in Unreal is resource intensive, especially on memory. My specs were `CPU: i9`, `Mem: 32GB`, `GPU: Nvidia 2070 Super`, `Storage: 2TB`. Often my memory was approximately 80% to 90% utilized. I used jetbrains Rider IDE for all of my development after testing VSCode and Visual Studio. Rider IDE is free for non-commercial use and I recommend using it as it has extremely good Unreal Engine support, jetbrains also provides free IDE's for students.
+- C++ development in Unreal is resource intensive, especially on memory. My specs were `CPU: Intel i9`, `Mem: 32GB`, `GPU: Nvidia 2070 Super`, `Storage: 2TB`. Often my memory was approximately 80% to 90% utilized. I used jetbrains Rider IDE for all of my development after testing VSCode and Visual Studio. Rider IDE is free for non-commercial use and I recommend using it as it has extremely good Unreal Engine support, jetbrains also provides free IDE's for students.
 
 ## Chapter Project Overview
 Brief explanation of each chapter and the resulting project that ensued.
 
-### Chapter 1 - 7
+### Chapter 1 - 2
+
+No project, AI concept introduction
+
+### Chapter 3 - 6 NavMesh
+**Entity has the ability to move through a level with geometry**
+
 - Using NavMesh Bounds Volume for pathfinding graph creation
 - Maps: `Gym_NavMesh_01`, `Gym_NavMesh_02`, `Gym_NavMesh_03`, `Gym_NavMesh_04`, `Gym_NavMesh_05`, `Gym_NavMesh_06`, `Gym_NavMesh_07`,
 
+### Chapter 7
+Introduction of Behavior Tree concept
+
 ### Chapter 8
-**Entity has the ability to move through a level with geometry**
+**Entity can only move if has appropriate battery charge**
 
 - Creating a unreal engine behavior tree
 - Create correlating blackboard 
