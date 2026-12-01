@@ -1,4 +1,4 @@
-# AI Directed Study Unreal Agility Arena
+# AI Directed Study Unreal Agility Arena (AI in Unreal Engine 5)
 This collection of individual projects from the book `AI in Unreal Engine 5` was done by Brian Simmons in the Fall 2026 semester. This README explains how this repository is structured, useful information to run project, and brief overview of chapters.
 
 ## Repository Information
