@@ -11,6 +11,9 @@ This collection of individual projects from the book `AI in Unreal Engine 5` was
 ## Levels
 Brief explanation of each level: what's happening in it and the important files / assets that drive functionality.
 
+- If the label is `Files (Unreal Assets)`, the files are under the Content directory.
+- If the label is `Files (C++)`, the files are under the Source directory which can only be seen in a code editor or by making sure C++ classes are shown in the Content Browser.
+
 ### Gym_NavMesh_01
 Entity moves to glowing arrow weaving through the obstacles.
 
