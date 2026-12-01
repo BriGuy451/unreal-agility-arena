@@ -3,9 +3,10 @@ This collection of individual projects from the book `AI in Unreal Engine 5` was
 
 ## Repository Information
 - Unreal Engine Version: `5.7.4`
-- C++ project and not a blueprint project. 
-- Tracks progression of each chapters starting from Ch. 8 to Ch. 14 (this is where the book focuses on C++, requiring C++ only project)
-- Branches for chapters are labeled `chapter<#>-start` and `chapter<#>-end`, where the hashtag correlates to the chapter number.
+- C++ project and not a blueprint project.
+- `main` branch includes completed project.
+- Branches for chapters are labeled `chapter<#>-start` and `chapter<#>-end`, where the hashtag correlates to the chapter number. (subsequent chapters are cumulative)
+- Does not include branches from Chapter 1 - 7 because the book does this chapter in a separate blueprint based project. I migrated those projects into this `C++` project since it can include blueprint made entities.
 - C++ development in Unreal is resource intensive, especially on memory. My specs were `CPU: Intel i9`, `Mem: 32GB`, `GPU: NVIDIA 2070 Super`, `Storage: 2TB`. Often my memory was approximately 80% to 90% utilized. I used jetbrains Rider IDE for all of my development after testing VSCode and Visual Studio. Rider IDE is free for non-commercial use and I recommend using it as it has extremely good Unreal Engine support, jetbrains also provides free IDE's for students. VSCode is a viable approach as long as you don't want to use C++ intellisense, but this requires either finding an extension to use or already being extremely familiar with the Unreal engine API.
 
 ## Levels
