@@ -21,6 +21,8 @@ Entity moves to glowing arrow weaving through the obstacles.
 - **Outliner**: `BP_NavMeshAgent`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target`
 - **Files (Unreal Assets)**: `BP_NavMeshAgent`
 
+![](./Readme_Images/Gym_NavMesh_01.png)
+
 ### Gym_NavMesh_02
 Entity moves to glowing arrow dealing with different cost of landscape and blocked path.
 
@@ -28,6 +30,8 @@ Uses NavModifierVolume to separate wooden bridge and the 'mud' it sits on top. M
 
 - **Outliner**: `NavModifierVolume`, `NavModifierVolume2`, `NavModifierVolume3`, `BP_NavMeshAgent`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target`
 - **Files (Unreal Assets)**: `BP_NavMeshAgent`
+
+![](./Readme_Images/Gym_NavMesh_02.png)
 
 ### Gym_NavMesh_03 [Not working correctly at this moment]
 Entity moves to glowing arrow which seats on separate navigation mesh by using a navigation link to connection separate navigation meshes.
@@ -37,6 +41,8 @@ Use of NavLinkProxy that allows connection of separate navigation meshes.
 - **Outliner**: `NavLinkProxy`, `NavMeshBoundsVolume`, `NavMeshBoundsVolume2`, `RecastNavMesh-Default`, `BP_NavMeshAgent`, `NS_Target`
 - **Files (Unreal Assets)**: `Nav_Area_Bridge`, `Nav_Area_Mud`, `BP_NavMeshAgent`
 
+![](./Readme_Images/Gym_NavMesh_03.png)
+
 ### Gym_NavMesh_04
 Entity moves through continuous changing environment to try and reach glowing arrow.
 
@@ -44,6 +50,8 @@ NavMesh is computed during runtime as environment changes (i.e., floating middle
 
 - **Outliner**: `BP_MovingPlatform` `BP_NavMeshAgent`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target`
 - **Files (Unreal Assets)**: `BP_MovingPlatform`, `BP_NavMeshAgent`
+
+![](./Readme_Images/Gym_NavMesh_04.png)
 
 ### Gym_NavMesh_05
 Two entities move to the glowing arrow taking different paths.
@@ -53,6 +61,8 @@ Each entity uses a Filter Class to internally modify the navigation graph weight
 - **Outliner**: `BP_NavMeshAgent x2`, `NavModifierVolume`, `NavModifierVolume2`, `NavModifierVolume3`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target`
 - **Files (Unreal Assets)**:  `NavFilter_MudWalker`, `BP_NavMeshAgent`
 
+![](./Readme_Images/Gym_NavMesh_05.png)
+
 ### Gym_NavMesh_06
 Several entities move between large environment crossing between each other until reaching their specific glowing arrows.
 
@@ -61,6 +71,8 @@ Entities use built in Reciprocal Velocity Obstacles (RVO) which is advanced obst
 - **Outliner**: `BP_NavMeshAgent x8`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target x8`
 - **Files (Unreal Assets)**: `BP_NavMeshAgent`
 
+![](./Readme_Images/Gym_NavMesh_06.png)
+
 ### Gym_NavMesh_07
 Several entities move between large environment crossing between each other until reaching their specific glowing arrows, now with increased obstacles to funnel entities into tight spaces demonstrating effectiveness of obstacle avoidance.
 
@@ -68,6 +80,8 @@ Entities use built in Reciprocal Velocity Obstacles (RVO) which is advanced obst
 
 - **Outliner**: `BP_NavMeshAgent x8`, `NavMeshBoundsVolume`, `RecastNavMesh-Default`, `NS_Target x8`
 - **Files (Unreal Assets)**: `BP_NavMeshAgent`
+
+![](./Readme_Images/Gym_NavMesh_07.png)
 
 ### Gym_BehaviorTree_01
 Entity randomly chooses a waypoint to move to, this process repeats as destinations are reached.
@@ -78,6 +92,8 @@ Entity is programmed to have a battery level. While the battery level is near fu
 - **Files (Unreal Assets)**: `AIRoamerDummyController`, `BT_RoamerDummy`, `BB_Dummy`, `BP_RoamerDummyCharacter`
 - **Files (C++)**: `BaseDummyAIController.h/cpp`, `BaseDummyCharacterFixed.h/cpp` , `BTTask_FindRandomLocation.h/cpp`, `BTService_BatteryCheck.h/cpp`, `BTTask_PlayMontage.h/cpp`, `BatteryIndicatorComponent.h/cpp`
 
+![](./Readme_Images/Gym_Behavior_Tree_01.png)
+
 ### Gym_BehaviorTree_02
 Entity randomly chooses target to fire projectile at, process repeats as targets are shot.
 
@@ -85,12 +101,16 @@ Entity randomly chooses target to fire projectile at, process repeats as targets
 - **Files (Unreal Assets)**: `AIGunnerDummyController`, `BT_GunnerDummy`, `BB_GunnerDummy`, `BP_GunnerDummy`, `BP_Target`
 - **Files (C++)**: `BTTask_FindAvailableTarget.h/cpp`, `BTService_SetAmmo.h/cpp`, `BTDecorator_CheckTagOnActor.h/cpp`, `BaseTarget.h/cpp`, `BaseWeaponComponent.h/cpp`, `BaseGunBullet.h/cpp`, `AnimNotify_Shoot.h/cpp`
 
+![](./Readme_Images/Gym_Behavior_Tree_02.png)
+
 ### Gym_PerceptionSystem_01
 Entity shoots at target once security camera registers perceivable object in its vision. Targets sit upon successful hit.
 
 - **Outliner**: `BP_GunnerDummy`, `BP_RoamerDummyCharacter x3`, `BP_SecurityCam`
 - **Files (Unreal Assets)**: `BP_SecurityCam`, `AISecurityCamController`
 - **Files (C++)**: `BaseSecurityCamAIController.h/cpp`, `BaseSecurityCam.h/cpp`, `BaseDummyAIController.h/cpp`
+
+![](./Readme_Images/Gym_PerceptionSystem_01.png)
 
 ### Gym_PerceptionSystem_02
 Shows the ability to 'scramble' the perception stimuli source so the security camera can't see.
@@ -100,11 +120,15 @@ The scrambler delays the registering of itself as a perception stimuli source wi
 - **Outliner**: `BP_GunnerDummy`, `BP_Scrambler`, `BP_SecurityCam`
 - **Files (Unreal Assets)**: `BP_Scrambler`
 
+![](./Readme_Images/Gym_PerceptionSystem_02.png)
+
 ### Gym_EQS_01
 Entity uses Environment Query System to find available targets to fire projectile at.
 
 - **Outliner**: `BP_GunnerDummy`, `BP_Target x5`
 - **Files (Unreal Assets)**: `AIEQSGunnerDummyController`, `BT_EQSGunnerDummy`, `EQS_FindTarget`
+
+![](./Readme_Images/Gym_EQS_01.png)
 
 ### Gym_StateTree_01
 Entity perceives sound within a range and investigates the source. Continues this process as sounds are emitted.
@@ -113,11 +137,15 @@ Entity perceives sound within a range and investigates the source. Continues thi
 - **Files (Unreal Assets)**: `ST_NoiseEmitter`, `STAI_Guard`, `STT_EmitNoise`, `AIGuardController`
 - **Files (C++)**: `BaseGuardAIController.h/cpp`
 
+![](./Readme_Images/Gym_StateTree_01.png)
+
 ### Gym_MassEntity_01
 Uses MassEntity plugin to efficiently spawn multiple static dummy objects.
 
 - **Outliner**: `MassSpawner`
 - **Files (Unreal Assets)**: `ME_DebugVisualizationConfig`, `EQS_SpawnEntitiesOnGrid`
+
+![](./Readme_Images/Gym_MassEntity_01.png)
 
 ### Gym_MassEntity_02
 Uses MassEntity to spawn entities with adaptive level-of-detail. Spawned entities range in their animation (or lack there-of) depending on whether they are in appropriate camera view and distance.
@@ -125,9 +153,13 @@ Uses MassEntity to spawn entities with adaptive level-of-detail. Spawned entitie
 - **Outliner**: `MassSpawner`
 - **Files (Unreal Assets)**: `ME_AudienceConfig`, `EQS_SpawnEntitiesOnGrid_ZOffset`
 
+![](./Readme_Images/Gym_MassEntity_02.png)
+
 ### Gym_SmartObject_01
 Entity uses Environment Query System to move around level deciding when to fire projectiles. Randomly the firearm will malfunction, requiring the entity go to the workbench and repair it. The workbench is implemented using Unreal's SmartObject system.
 
 - **Outliner**: `BP_Workbench`, `BP_TinkererDummyCharacter`
 - **Files (Unreal Assets)**: `BT_Tinkerer`, `BB_Tinkerer`, `BP_Tinkerer`, `EQS_FindShootLocation`, `EQS_FindWorkbench`, `SOD_Workbench`, 
 - **Files (C++)**: `BTTask_TossCoin.h/cpp`
+
+![](./Readme_Images/Gym_SmartObject_01.png)
